@@ -14,11 +14,3 @@
 <p align="center">
   <img alt="Coding with music" src="https://github.com/farhansadikgalib/raw/blob/master/Profile/code_with_music.gif" width="100%" />
 </p>
-
----
-
-<h3 align="center">🎧 Now playing</h3>
-
-<p align="center">
-  <a href="https://open.spotify.com/user/smpbl4hagqh67kot5rtjqclzv"><img src="https://novatorem.vercel.app/api/spotify" alt="Spotify now playing" /></a>
-</p>
