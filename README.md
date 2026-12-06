@@ -1,8 +1,8 @@
 <h1 align="center">Hi there, I'm Farhan 👋</h1>
-<h3 align="center">Senior Mobile Application Developer</h3>
 
 <p align="center">
-  <i>“What we know is a drop, what we don't know is an ocean.”</i>
+  <b>Senior Mobile Application Developer</b><br />
+  <sub>Flutter · Kotlin · SwiftUI</sub>
 </p>
 
 <p align="center">
@@ -12,5 +12,7 @@
 </p>
 
 <p align="center">
-  <img alt="Coding with music" src="https://github.com/farhansadikgalib/raw/blob/master/Profile/code_with_music.gif" width="100%" />
+  <img src="https://github.com/farhansadikgalib/raw/blob/master/Profile/code_with_music.gif" width="85%" alt="Coding with music" />
 </p>
+
+<p align="center"><i>“What we know is a drop, what we don't know is an ocean.”</i></p>
